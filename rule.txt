@@ -380,8 +380,10 @@ zongheng.com###zh_ab_rb,#sumcard_flag,#gameFTip
 
 chuangshi.qq.com##.topbanner,.mainbox>div.adv,div.jpBanner.fr,.banner_index,.main_banner,#advert
 
+suduguu.com##.gg
+suduguu.com##+js(set, nocopy, noopFunc)
 ||www.suduguu.com/config/$script
-||biquge7.top/uni-ggs.js$script
+||biquge7.top^$third-party
 ||static.cloudflareinsights.com/beacon.$script
 |https://$third-party,script,domain=washai.net|suduguu.com
 book.washai.net##+js(set, __novelAdClickRuntime, 1)
