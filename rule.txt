@@ -1,6 +1,6 @@
 [Adblock Plus 2.0]
 ! Title: 乘风 广告过滤规则
-! Version: 202509081
+! Version: 202612291
 ! Expires: 2 days
 ! Homepage: https://github.com/xinggsf/Adblock-Plus-Rule/issues
 
@@ -380,9 +380,12 @@ zongheng.com###zh_ab_rb,#sumcard_flag,#gameFTip
 
 chuangshi.qq.com##.topbanner,.mainbox>div.adv,div.jpBanner.fr,.banner_index,.main_banner,#advert
 
-||hjwzw.com/js/n$script
-tianyabooks.com##div[class^=bread_]
-||www.tianyabooks.com/$script,inline-script
+||www.suduguu.com/config/$script
+||biquge7.top/uni-ggs.js$script
+||static.cloudflareinsights.com/beacon.$script
+|https://$third-party,script,domain=washai.net|suduguu.com
+book.washai.net##+js(set, __novelAdClickRuntime, 1)
+||washai.net/ad/
 
 ||img16.diyifanwen.com
 gushiwen.cn###threeWeixin2

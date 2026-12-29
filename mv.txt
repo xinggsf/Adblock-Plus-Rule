@@ -15,11 +15,12 @@ cad.youku.com
 ||g.alicdn.com/htmlVodP2P/$script
 
 www.iqiyi.com##div[class^="film-feed_filmFeed_"]:has(>div>a[href^="https://wy.668wan.com"])
-iqiyi.com##a[href^="https://ads."]
+iqiyi.com##a[href^="https://ads."],#middle_banner_ad_bk
 iqiyi.com##.black-screen[data-cupid=adblock-blackscreen], .qy-plist-ad
 iqiyi.com##.cupid-panel + div, div[data-adzone],#block-V
-iqiyi.com##+js(set, Object.prototype.blackscreenDuration, 1)
-iqiyi.com##+js(set, QiyiPlayerProphetData.a.data, {})
+!iqiyi.com##+js(set, Object.prototype.getBlackscreenDuration, 1, as, function)
+!iqiyi.com##+js(set, QiyiPlayerProphetData.a.data, {})
+!iqiyi.com##+js(set, QiyiPlayerProphetData.a.d.l, '')
 m.iqiyi.com##+js(set, Object.prototype.adPlayerId, '')
 t7z.cupid.iqiyi.com
 ||static.iqiyi.com/js/common/mars_v.js^$script
